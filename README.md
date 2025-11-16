@@ -5,7 +5,7 @@
 
 ## Descripción
 
-Implementación profesional y modular del algoritmo **Particle Swarm Optimization (PSO)** según Kennedy & Eberhart (1995). Este proyecto incluye:
+Implementación del algoritmo **Particle Swarm Optimization (PSO)** según Kennedy & Eberhart (1995). Este proyecto incluye:
 
 - Código modular y documentado
 - Múltiples funciones benchmark
